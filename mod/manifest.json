@@ -1,0 +1,14 @@
+{
+  "Name": "Better Good Piles",
+  "Version": "0.2.0.0",
+  "Id": "LocalAI.TimberbornRecoveredGoodsSupply",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "Beavers take goods from piles left by demolished buildings before going to a storage. Builders don't haul a pile away while it still supplies nearby work. Formerly Recovered Goods Supply.",
+  "RequiredMods": [
+    {
+      "Id": "Harmony",
+      "MinimumVersion": "2.4.1"
+    }
+  ],
+  "OptionalMods": []
+}
